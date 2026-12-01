@@ -14,6 +14,8 @@
 - Préparation des contrats SQL et du déploiement indépendant.
 - Vingt contrats SQL du carnet et six contrats du raccordement V2 réussis ; données de test annulées.
 - Pages, API, médias et styles vérifiés sur le serveur Node.js de production local, avec Supabase connecté. CSS identique à la V1.
-- Dépôt `ADLIB-Mrani/Mes-projets-V2` créé après connexion GitHub. La branche de préparation conserve les vérifications avant publication ; le service Render V2 reste à déployer.
+- Dépôt `ADLIB-Mrani/Mes-projets-V2` créé et application complète publiée sur `main`.
+- Service Render indépendant confirmé `live` : [https://portfolio-mohamed-mrani-v2.onrender.com/](https://portfolio-mohamed-mrani-v2.onrender.com/), avec lecture Supabase du modèle `atelier_sd`.
+- Contrôles publics réussis : pages, médias, CSS, JavaScript, API, projet inconnu en 404, filtre C2 et réinitialisation. Les deux workflows du nouveau dépôt ont réussi.
 
 Le journal antérieur reste dans `docs/historique-v1/AVANCEMENT.md`. Les étapes de la V1 ne sont pas présentées comme des séances nouvelles de développement de la V2.

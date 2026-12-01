@@ -2,7 +2,9 @@
 
 Application complète de Mohamed Mrani Alaoui, reprise de la V1 et raccordée à une base de conception distincte. La présentation, la navigation, les filtres et les pages sont conservés.
 
-Dépôt de destination : [ADLIB-Mrani/Mes-projets-V2](https://github.com/ADLIB-Mrani/Mes-projets-V2). Publication Render en préparation ; le lien sera ajouté après vérification du déploiement.
+**Site public : [https://portfolio-mohamed-mrani-v2.onrender.com/](https://portfolio-mohamed-mrani-v2.onrender.com/)**
+
+Code : [ADLIB-Mrani/Mes-projets-V2](https://github.com/ADLIB-Mrani/Mes-projets-V2). Déploiement Render confirmé et connexion Supabase vérifiée.
 
 ## La même application, avec la base du carnet
 

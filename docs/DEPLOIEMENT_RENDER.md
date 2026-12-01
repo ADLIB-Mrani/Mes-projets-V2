@@ -10,7 +10,9 @@
 | Build | `npm ci --include=dev && npm test && npm run build:render` |
 | Démarrage | `npm run start:render` |
 
-La publication est en préparation. Le service V2 sera créé séparément de `portfolio-mohamed-mrani` et son adresse sera consignée après confirmation de l’état `live`.
+Site public : [https://portfolio-mohamed-mrani-v2.onrender.com/](https://portfolio-mohamed-mrani-v2.onrender.com/).
+
+Déploiement `dep-dc7ae5nlot8c73925ta0` confirmé `live`, depuis le commit `7438a00dc857b84f97d1f53f1ad1a68de8cc8f39`. Service `srv-dc7ae57lot8c73925rvg`, dans l’espace Render `My Workspace` confirmé par l’utilisateur. Les pages, filtres, médias et API ont été vérifiés après publication.
 
 ## Configuration
 
